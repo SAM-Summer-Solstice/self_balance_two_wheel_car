@@ -1,0 +1,30 @@
+# ---- Keil MDK 构建产物 ----
+BalanceCar/MDK-ARM/BalanceCar/
+BalanceCar/MDK-ARM/DebugConfig/
+BalanceCar/MDK-ARM/RTE/
+*.uvguix.*
+*.lst
+*.map
+*.axf
+*.hex
+*.bin
+*.dep
+*.crf
+*.o
+*.d
+*.lnp
+*.iex
+*.sct
+*.htm
+build.log
+
+# ---- CubeMX 拷进来但本项目用不到的部分 ----
+# 本项目没用 CMSIS-DSP，也没链接预编译 lib；需要自包含时删掉这两行
+BalanceCar/Drivers/CMSIS/DSP/
+BalanceCar/Drivers/CMSIS/Lib/
+
+# ---- 调试器/编译器缓存 ----
+*.scvd
+*.uvopt.bak
+*.uvproj.bak
+JLinkLog.txt
